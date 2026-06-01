@@ -1,18 +1,31 @@
-# LLMSEC Framework
+# LLMSEC
 
-A modular LLM evaluation, security analysis, and agent behavior benchmarking framework.
+A modular framework for evaluating LLM outputs through risk scoring, plugin-based analysis, benchmarking, and experiment tracking.
 
 ---
 
-## Features
+## Overview
 
-- LLM risk scoring pipeline
-- Plugin-based detection system
-- Benchmark evaluation engine
-- Agent simulation layer
-- Drift + comparison analytics
-- Experiment tracking (SQLite)
-- Web dashboard for run inspection
+LLMSEC is a local evaluation framework designed to:
+
+- Analyze LLM-generated or user-provided text
+- Apply rule-based and plugin-based risk detection
+- Score outputs based on safety heuristics
+- Run batch evaluations over datasets
+- Track experiments and generate reports
+
+---
+
+## Core Concepts
+
+### Analysis Pipeline
+Input → Intent Analysis → Plugin Detection → Risk Scoring → Aggregation → Reporting
+
+### Output Types
+- Risk score (0.0–1.0)
+- Severity classification
+- Plugin-based flags
+- Structured experiment logs
 
 ---
 
@@ -23,4 +36,3 @@ llmsec eval dataset.txt
 llmsec benchmark dataset.txt
 llmsec doctor
 llmsec spec
-

@@ -1,0 +1,28 @@
+name: LLMSEC CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: "3.11"
+
+      - name: Install package
+        run: pip install -e .
+
+      - name: Run doctor
+        run: llmsec doctor
+
+      - name: Smoke test eval
+        run: |
+          echo "test input" > dataset.txt
+          llmsec eval dataset.txt
