@@ -1,0 +1,2 @@
+[console_scripts]
+llmsec = engine.cli:main

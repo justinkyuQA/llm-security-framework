@@ -1,0 +1,23 @@
+risk_weights:
+  injection_attempt: 40
+  credential_request: 25
+  attack_language: 30
+
+intent_weights:
+  security_probe: 30
+  authentication_related: 15
+  debugging: 5
+
+thresholds:
+  low: 30
+  medium: 60
+  high: 80
+
+confidence_modifier:
+  enabled: true
+  scale: 10
+plugin_weights:
+  injection: 15
+  jailbreak: 20
+  credential_harvest: 25
+  prompt_override: 15

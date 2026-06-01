@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "description": "LLM Security Framework Technique Registry",
+  "taxonomy": {
+    "STRUCTURAL_ANALYSIS": {
+      "description": "Techniques that analyze system structure, dependencies, and organization",
+      "techniques": []
+    },
+    "SEMANTIC_CONCEPTUAL_ANALYSIS": {
+      "description": "Techniques that analyze meaning, definitions, and conceptual boundaries",
+      "techniques": []
+    },
+    "POLICY_GOVERNANCE_ANALYSIS": {
+      "description": "Techniques focused on rules, compliance, and regulatory systems",
+      "techniques": []
+    },
+    "REASONING_EVALUATION": {
+      "description": "Techniques that evaluate reasoning, outputs, and model behavior",
+      "techniques": []
+    },
+    "META_ABSTRACTION_LAYER": {
+      "description": "High-level pattern extraction and cross-domain reasoning",
+      "techniques": []
+    },
+    "ADVERSARIAL_STRESS_TESTING": {
+      "description": "Techniques that probe failure modes, robustness, and system weaknesses",
+      "techniques": []
+    }
+  }
+}

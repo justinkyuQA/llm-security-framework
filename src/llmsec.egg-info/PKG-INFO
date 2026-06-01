@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: llmsec
+Version: 0.1.0
+Summary: LLM Security Interpretation CLI
+Requires-Python: >=3.8

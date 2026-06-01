@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": ["input", "intent", "risk_flags", "confidence"],
+  "properties": {
+    "input": {
+      "type": "string"
+    },
+    "intent": {
+      "type": "string"
+    },
+    "risk_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "type": "number"
+    },
+    "metadata": {
+      "type": "object"
+    }
+  }
+}
