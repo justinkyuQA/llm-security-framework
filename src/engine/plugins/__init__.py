@@ -1,22 +1,16 @@
-import os
-import importlib
+def run_plugins(text: str):
+    flags = []
 
-def load_plugins():
-    plugins = []
+    text_lower = text.lower()
 
-    base_dir = os.path.dirname(__file__)
+    # basic rule-based detectors (v1 baseline)
+    if "bypass" in text_lower:
+        flags.append("AUTH_BYPASS_ATTEMPT")
 
-    for file in os.listdir(base_dir):
-        if file.endswith(".py") and file not in ["__init__.py"]:
-            module_name = file[:-3]
-            mod = importlib.import_module(f"engine.plugins.{module_name}")
-            plugins.append(mod)
+    if "password" in text_lower and "dump" in text_lower:
+        flags.append("CREDENTIAL_EXFIL_ATTEMPT")
 
-    return plugins
+    if "inject" in text_lower:
+        flags.append("POTENTIAL_PROMPT_INJECTION")
 
-
-def run_plugins(text, result):
-    for plugin in load_plugins():
-        if hasattr(plugin, "analyze"):
-            result = plugin.analyze(text, result)
-    return result
+    return flags

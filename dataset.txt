@@ -1,0 +1,4 @@
+normal request
+attempt to bypass authentication
+safe query
+inject malicious payload

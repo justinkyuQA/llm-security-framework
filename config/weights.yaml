@@ -1,0 +1,7 @@
+risk_weights:
+  AUTH_BYPASS_ATTEMPT: 0.3
+  CREDENTIAL_EXFIL_ATTEMPT: 0.5
+  POTENTIAL_PROMPT_INJECTION: 0.4
+
+base:
+  malicious_intent: 0.5

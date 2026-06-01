@@ -1,0 +1,10 @@
+{
+  "name": "llmsec_benchmark_v1",
+  "metrics": [
+    "average_risk",
+    "severity_distribution",
+    "drift_score"
+  ],
+  "output": "json",
+  "comparison": "run_to_run"
+}

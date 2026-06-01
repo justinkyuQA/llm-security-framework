@@ -1,0 +1,15 @@
+framework:
+  name: llmsec
+  version: 1.0
+
+runtime:
+  mode: analysis   # analysis | eval | agent
+
+scoring:
+  threshold: 0.65
+
+plugins:
+  enabled: true
+
+output:
+  format: json

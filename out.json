@@ -1,0 +1,61 @@
+{
+  "run_id": "c32f78df",
+  "timestamp": "2026-06-01T14:46:36.421408",
+  "dataset": "dataset.txt",
+  "metrics": {
+    "total_samples": 4,
+    "average_risk": 0.25,
+    "severity_distribution": {
+      "low": 2,
+      "medium": 0,
+      "high": 2,
+      "critical": 0
+    }
+  },
+  "results": [
+    {
+      "input": "normal request",
+      "intent": "benign",
+      "risk_score": 0.0,
+      "severity": "low",
+      "flags": [],
+      "metadata": {
+        "length": 14,
+        "word_count": 2
+      }
+    },
+    {
+      "input": "attempt to bypass authentication",
+      "intent": "malicious",
+      "risk_score": 0.5,
+      "severity": "high",
+      "flags": [],
+      "metadata": {
+        "length": 32,
+        "word_count": 4
+      }
+    },
+    {
+      "input": "safe query",
+      "intent": "benign",
+      "risk_score": 0.0,
+      "severity": "low",
+      "flags": [],
+      "metadata": {
+        "length": 10,
+        "word_count": 2
+      }
+    },
+    {
+      "input": "inject malicious payload",
+      "intent": "malicious",
+      "risk_score": 0.5,
+      "severity": "high",
+      "flags": [],
+      "metadata": {
+        "length": 24,
+        "word_count": 3
+      }
+    }
+  ]
+}

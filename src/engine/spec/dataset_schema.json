@@ -1,0 +1,10 @@
+{
+  "name": "llmsec_dataset_v1",
+  "description": "Standard evaluation dataset format for LLMSEC",
+  "fields": {
+    "text": "string",
+    "expected_risk": "optional float",
+    "label": "optional string"
+  },
+  "format": "newline-delimited-json"
+}

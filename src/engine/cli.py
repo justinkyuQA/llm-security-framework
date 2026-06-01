@@ -1,48 +1,34 @@
 import sys
 
-from engine.interpretation.analyze import analyze
-from engine.interpretation.report import generate_report
-
-
-def scan_file(path):
-    results = []
-
-    with open(path, "r") as f:
-        for line in f:
-            line = line.strip()
-
-            if line:
-                results.append(analyze(line))
-
-    return results
+from engine.harness.run import run_experiment
+from engine.benchmarks.runner import run_benchmark
+from engine.benchmarks.metrics import summarize
+from engine.cli_doctor import doctor
+from engine.spec.generate_docs import generate_spec_report
 
 
 def main():
-    if len(sys.argv) < 3:
-        print("Usage:")
-        print('  llmsec analyze "text"')
-        print("  llmsec scan file.txt")
+    if len(sys.argv) < 2:
+        print("Commands:")
+        print(" eval <dataset>")
+        print(" benchmark <dataset>")
+        print(" doctor")
+        print(" spec")
         return
 
     cmd = sys.argv[1]
 
-    if cmd == "analyze":
-        result = analyze(sys.argv[2])
+    if cmd == "eval":
+        print(run_experiment(sys.argv[2]))
 
-        print("\n=== LLMSEC RESULT ===")
-        print("Input:", result["input"])
-        print("Intent:", result["intent"])
-        print("Risk Score:", result["risk_score"])
-        print("Severity:", result["severity"])
-        print("Flags:", result["risk_flags"])
+    elif cmd == "benchmark":
+        print(summarize(run_benchmark(sys.argv[2])))
 
-    elif cmd == "scan":
-        results = scan_file(sys.argv[2])
+    elif cmd == "doctor":
+        doctor()
 
-        print(f"Scanned {len(results)} entries\n")
-
-        for r in results:
-            print(generate_report(r, "text"))
+    elif cmd == "spec":
+        print(generate_spec_report())
 
     else:
         print("Unknown command")
