@@ -38,3 +38,10 @@ CLI → Run Model → Storage → Exporter
 
 ```bash id="r3"
 python -m src.llmsec.engine.cli
+## NOT INCLUDED IN v1.0
+
+The following module is intentionally excluded from this release:
+
+- Prompt Injection Suite (planned v1.1)
+
+This module is under active development and not considered stable or release-ready.

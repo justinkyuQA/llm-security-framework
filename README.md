@@ -38,3 +38,11 @@ CLI → Run Model → Storage → Exporter
 
 ```bash id="r3"
 python -m src.llmsec.engine.cli
+## Modules
+
+### v1.0 Stable Release
+- LLMSEC Engine (core evaluation system)
+- Exporter (Obsidian / markdown output system)
+
+### Planned (v1.1)
+- Prompt Injection Suite (security / adversarial testing module)
