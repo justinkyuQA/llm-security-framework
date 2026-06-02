@@ -1,24 +1,61 @@
+"""
+Run Storage Layer (v1.0)
+
+Single source of truth for persisting and loading RunRecord objects.
+"""
+
 import json
 import os
-from datetime import datetime
+from typing import Dict, Any
 
-RUN_FILE = "runs.jsonl"
-
-def save_run(run):
-    run = {
-        "timestamp": datetime.utcnow().isoformat(),
-        "data": run
-    }
-
-    with open(RUN_FILE, "a") as f:
-        f.write(json.dumps(run) + "\n")
-
-    return run
+RUN_DIR = "src/llmsec/engine/runs/data"
 
 
-def load_runs():
-    if not os.path.exists(RUN_FILE):
-        return []
+def _ensure_dir():
+    os.makedirs(RUN_DIR, exist_ok=True)
 
-    with open(RUN_FILE, "r") as f:
-        return [json.loads(line) for line in f if line.strip()]
+
+def save_run(run) -> str:
+    """
+    Persist a RunRecord to disk.
+    Returns file path.
+    """
+
+    _ensure_dir()
+
+    run_dict = run.to_dict() if hasattr(run, "to_dict") else run.__dict__
+
+    path = os.path.join(RUN_DIR, f"{run.run_id}.json")
+
+    with open(path, "w") as f:
+        json.dump(run_dict, f, indent=2)
+
+    return path
+
+
+def load_run(run_id: str) -> Dict[str, Any]:
+    """
+    Load a persisted run by ID.
+    """
+
+    path = os.path.join(RUN_DIR, f"{run_id}.json")
+
+    if not os.path.exists(path):
+        raise FileNotFoundError(f"Run not found: {run_id}")
+
+    with open(path, "r") as f:
+        return json.load(f)
+
+
+def list_runs():
+    """
+    Return all stored runs.
+    """
+
+    _ensure_dir()
+
+    return [
+        f.replace(".json", "")
+        for f in os.listdir(RUN_DIR)
+        if f.endswith(".json")
+    ]
