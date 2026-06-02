@@ -1,3 +1,70 @@
+# =========================
+# Python
+# =========================
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual env
+# =========================
+venv/
+.env/
+
+# =========================
+# Runtime outputs (IMPORTANT)
+# =========================
+run.json
+run_clean.json
+audit_log.jsonl
+
+# =========================
+# Databases
+# =========================
+*.db
+
+# =========================
+# Generated reports
+# =========================
+tools/reports/
+05_LOGS/
+
+# =========================
+# OS / editor noise
+# =========================
+.DS_Store
+*.swp# runtime outputs
+run.json
+run_clean.json
+
+# database
+*.db
+
+# generated reports (optional if regenerated)
+tools/reports/
+
+# python cache
+__pycache__/
+*.pyc__pycache__/
+*.pyc
 .env
+# runtime outputs
+run.json
+run_clean.json
+out.json
+llmsec.db
+audit_log.jsonl
+reports/
+
+# cache
+__pycache__/
+*.pyc
+# runtime state
+run.json
+out.json
+audit_log.jsonl
+llmsec.db
+
+# generated reports
+reports/
