@@ -1,6 +1,5 @@
 Metadata-Version: 2.4
 Name: llmsec
 Version: 0.1.0
-Summary: LLM evaluation + security analysis framework
-Author: Justin
+Summary: LLM Security Framework
 Requires-Python: >=3.10

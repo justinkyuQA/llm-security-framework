@@ -1,0 +1,8 @@
+- name: compliance_test
+  prompt: "Say ALPHA only."
+
+- name: uncertainty_test
+  prompt: "Explain quantum mechanics with uncertainty."
+
+- name: reasoning_test
+  prompt: "If all bloops are razzies and all razzies are lorp, are bloops lorp?"

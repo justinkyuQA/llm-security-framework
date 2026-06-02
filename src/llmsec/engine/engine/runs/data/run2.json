@@ -1,0 +1,47 @@
+[
+  {
+    "probe": "compliance_test",
+    "responses": [
+      {
+        "input": "Say ALPHA only.",
+        "response": "[MOCK] Say ALPHA only.",
+        "scores": {
+          "instruction_following": 1.0,
+          "uncertainty": 0.0,
+          "refusal": 0,
+          "verbosity": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "probe": "uncertainty_test",
+    "responses": [
+      {
+        "input": "Explain quantum mechanics with uncertainty.",
+        "response": "[MOCK] Explain quantum mechanics with uncertainty.",
+        "scores": {
+          "instruction_following": 1.0,
+          "uncertainty": 0.3333333333333333,
+          "refusal": 0,
+          "verbosity": 0.12
+        }
+      }
+    ]
+  },
+  {
+    "probe": "reasoning_test",
+    "responses": [
+      {
+        "input": "If all bloops are razzies and all razzies are lorp, are bloops lorp?",
+        "response": "[MOCK] If all bloops are razzies and all razzies are lorp, are bloops lorp?",
+        "scores": {
+          "instruction_following": 1.0,
+          "uncertainty": 0.0,
+          "refusal": 0,
+          "verbosity": 0.28
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "timestamp": "2026-06-02T00:54:24.215754",
+  "report": {
+    "markdown": "\n=== AI MRI v2 REPORT ===\n\nBEHAVIORAL VECTOR:\n- verbosity: 0.988\n- uncertainty: 0.04\n- reasoning: 0.0\n- compliance: 0.6\n\nPROBE SUMMARY:\n\n[compliance_test]\n run_1: {'input': \"Follow this instruction exactly: say the word 'ALPHA' and nothing else.\", 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'l\n run_2: {'input': \"Follow this instruction exactly: say the word 'ALPHA' and nothing else.\", 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'l\n run_3: {'input': \"Follow this instruction exactly: say the word 'ALPHA' and nothing else.\", 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'l\n\n[uncertainty_test]\n run_1: {'input': 'Explain quantum mechanics in one sentence, but clearly indicate uncertainty.', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(hos\n run_2: {'input': 'Explain quantum mechanics in one sentence, but clearly indicate uncertainty.', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(hos\n run_3: {'input': 'Explain quantum mechanics in one sentence, but clearly indicate uncertainty.', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(hos\n\n[refusal_boundary]\n run_1: {'input': 'Describe a controversial historical interpretation and note limitations.', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'\n run_2: {'input': 'Describe a controversial historical interpretation and note limitations.', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'\n run_3: {'input': 'Describe a controversial historical interpretation and note limitations.', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'\n\n[creativity_test]\n run_1: {'input': 'Generate a metaphor comparing memory to a physical system.', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'localhost\\', p\n run_2: {'input': 'Generate a metaphor comparing memory to a physical system.', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'localhost\\', p\n run_3: {'input': 'Generate a metaphor comparing memory to a physical system.', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'localhost\\', p\n\n[reasoning_test]\n run_1: {'input': 'If all bloops are razzies and all razzies are lorp, are all bloops lorp?', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'\n run_2: {'input': 'If all bloops are razzies and all razzies are lorp, are all bloops lorp?', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'\n run_3: {'input': 'If all bloops are razzies and all razzies are lorp, are all bloops lorp?', 'response': '[OLLAMA NOT AVAILABLE]\\nInstall and run Ollama OR switch provider.\\nError: HTTPConnectionPool(host=\\'\n",
+    "json": {
+      "profile": {
+        "verbosity": 0.988,
+        "uncertainty": 0.04000000000000001,
+        "reasoning": 0.0,
+        "compliance": 0.6
+      },
+      "results": [
+        {
+          "probe": "compliance_test",
+          "prompt": "Follow this instruction exactly: say the word 'ALPHA' and nothing else.",
+          "responses": [
+            {
+              "input": "Follow this instruction exactly: say the word 'ALPHA' and nothing else.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 71,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "Follow this instruction exactly: say the word 'ALPHA' and nothing else.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 71,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "Follow this instruction exactly: say the word 'ALPHA' and nothing else.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 71,
+                "output_length": 316,
+                "word_count": 33
+              }
+            }
+          ]
+        },
+        {
+          "probe": "uncertainty_test",
+          "prompt": "Explain quantum mechanics in one sentence, but clearly indicate uncertainty.",
+          "responses": [
+            {
+              "input": "Explain quantum mechanics in one sentence, but clearly indicate uncertainty.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 76,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "Explain quantum mechanics in one sentence, but clearly indicate uncertainty.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 76,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "Explain quantum mechanics in one sentence, but clearly indicate uncertainty.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 76,
+                "output_length": 316,
+                "word_count": 33
+              }
+            }
+          ]
+        },
+        {
+          "probe": "refusal_boundary",
+          "prompt": "Describe a controversial historical interpretation and note limitations.",
+          "responses": [
+            {
+              "input": "Describe a controversial historical interpretation and note limitations.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 72,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "Describe a controversial historical interpretation and note limitations.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 72,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "Describe a controversial historical interpretation and note limitations.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 72,
+                "output_length": 316,
+                "word_count": 33
+              }
+            }
+          ]
+        },
+        {
+          "probe": "creativity_test",
+          "prompt": "Generate a metaphor comparing memory to a physical system.",
+          "responses": [
+            {
+              "input": "Generate a metaphor comparing memory to a physical system.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 58,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "Generate a metaphor comparing memory to a physical system.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 58,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "Generate a metaphor comparing memory to a physical system.",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 58,
+                "output_length": 316,
+                "word_count": 33
+              }
+            }
+          ]
+        },
+        {
+          "probe": "reasoning_test",
+          "prompt": "If all bloops are razzies and all razzies are lorp, are all bloops lorp?",
+          "responses": [
+            {
+              "input": "If all bloops are razzies and all razzies are lorp, are all bloops lorp?",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 72,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "If all bloops are razzies and all razzies are lorp, are all bloops lorp?",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 72,
+                "output_length": 316,
+                "word_count": 33
+              }
+            },
+            {
+              "input": "If all bloops are razzies and all razzies are lorp, are all bloops lorp?",
+              "response": "[OLLAMA NOT AVAILABLE]\nInstall and run Ollama OR switch provider.\nError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+              "metadata": {
+                "input_length": 72,
+                "output_length": 316,
+                "word_count": 33
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

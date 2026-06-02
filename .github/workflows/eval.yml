@@ -1,0 +1,29 @@
+name: LLM Eval CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install pyyaml flask
+
+      - name: Run baseline (if missing)
+        run: |
+          PYTHONPATH=src python -c "from engine.ci.baseline import create_baseline; create_baseline()" || true
+
+      - name: Run CI eval
+        run: |
+          PYTHONPATH=src python -c "from engine.ci.eval import evaluate; import json; print(json.dumps(evaluate('latest'), indent=2))"
